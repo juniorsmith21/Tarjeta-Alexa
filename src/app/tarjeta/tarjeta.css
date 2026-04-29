@@ -1,0 +1,48 @@
+.padre{
+width: 100%px;
+height: 650px;
+border-radius: 10px;
+display: flex;
+justify-content: center;
+
+}
+.hijo{
+    width: 500px;
+    height: 500px;
+    border-radius: 20px;
+    background:linear-gradient(1deg, rgb(23, 81, 76),rgb(77, 81, 75));
+    margin-top: 100px;
+    display: flex;
+    text-align: center;
+    border: 2px solid rgb(65, 63, 63);
+    flex-direction: column;
+
+
+    }
+    
+    
+    h1{
+        margin-top: 90px;
+    }
+h2{
+    margin-top: 45px;
+}
+.img2{
+    width: 200px;
+    height: 200px;
+    animation: moverse 1s infinite;
+    
+}
+@keyframes moverse{
+    0% {transform: scale(1);}
+    50% {transform: scale(1.1);}
+    100% {transform: scale(1);}
+}
+.img1{
+    width: 40px;
+    height: 30px;
+    margin-left: 20px;
+    position: absolute;
+    top: 470px;
+    right: 750px;
+}
